@@ -1,5 +1,6 @@
 # Cresthold
 
-The public website for Cresthold, a tower defense game for iPhone and iPad: privacy policy and support.
+Cresthold's website, privacy policy and support page are at https://www.cresthold.io/. The pages in this repository
+(https://szeni23.github.io/cresthold/) only point there.
 
-Site: https://szeni23.github.io/cresthold/
+Questions, bugs and ideas: open an issue in this repository.
